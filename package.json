@@ -1,0 +1,24 @@
+{
+  "name": "pizzeria-la-pizzeria",
+  "version": "1.0.0",
+  "description": "Sitio web de La Pizzería - Auténtica Pizza Italiana con servidor Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "pizzeria",
+    "restaurant",
+    "express",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
