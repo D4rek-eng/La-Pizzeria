@@ -6,7 +6,7 @@ const PORT = process.env.PORT || 3000;
 
 // Ruta raíz que responde "Hola, Node.js con NPM" (requisito de la actividad)
 app.get('/', (req, res) => {
-    res.send('Hola, Node.js con NPM');
+    res.sendFile(path.join(__dirname, 'index.html'));
 });
 
 // Ruta para servir el sitio web de La Pizzería
